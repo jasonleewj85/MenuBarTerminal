@@ -1,6 +1,16 @@
-# Mini Terminal (MenuBarTerminal)
+<p align="center">
+  <img src="assets/app-icon.png" width="96" height="96" alt="Mini Terminal App Icon" />
+</p>
 
-A native macOS Menu Bar Terminal inspired by Apple's Control Center design, built with SwiftUI, AppKit, and [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm).
+<h1 align="center">Mini Terminal (MenuBarTerminal)</h1>
+
+<p align="center">
+  A native macOS Menu Bar Terminal inspired by Apple's Control Center design, built with SwiftUI, AppKit, and <a href="https://github.com/migueldeicaza/SwiftTerm">SwiftTerm</a>.
+</p>
+
+<p align="center">
+  <img src="assets/screenshot.png" width="684" alt="Mini Terminal Screenshot" />
+</p>
 
 ## Features
 
