@@ -12,6 +12,19 @@
   <img src="assets/screenshot.png" width="780" alt="Mini Terminal Screenshot" />
 </p>
 
+## Download
+
+Download the pre-built macOS (Apple Silicon) installer:
+
+- **[Download MiniTerminal.dmg (v1.0.0)](https://github.com/jasonleewj85/MenuBarTerminal/releases/latest/download/MiniTerminal.dmg)** *(also available in [`dist/MiniTerminal.dmg`](dist/MiniTerminal.dmg))*
+
+1. Open `MiniTerminal.dmg` and drag **MiniTerminal.app** into **Applications**.
+2. Because the app is ad-hoc signed (not notarized with a paid Apple Developer ID), run this once in Terminal to clear the macOS quarantine flag:
+   ```bash
+   xattr -cr /Applications/MiniTerminal.app
+   ```
+3. Launch **Mini Terminal** from Applications (or Spotlight) and press **`⌃~`** anytime to toggle it.
+
 ## Features
 
 - **Native Control Center Aesthetic**: 20pt continuous squircle translucent glass popover with native menu bar icon sizing and locked native highlight state while open.

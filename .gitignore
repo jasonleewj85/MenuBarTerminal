@@ -10,3 +10,4 @@ MiniTerminal.app/
 AppIcon.iconset/
 *.zip
 *.dmg
+!dist/MiniTerminal.dmg
