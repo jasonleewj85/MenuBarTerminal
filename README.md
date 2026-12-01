@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshot.png" width="684" alt="Mini Terminal Screenshot" />
+  <img src="assets/screenshot.png" width="780" alt="Mini Terminal Screenshot" />
 </p>
 
 ## Features
